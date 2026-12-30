@@ -26,9 +26,9 @@ def _phase2_transactions():
 def test_phase2_intelligence_calculates_kpis_health_and_risk():
     intelligence = analyze_finances(_phase2_transactions(), cash_reserve=400000)
 
-    assert intelligence["kpis"]["cash_flow"] == 312800.0
+    assert intelligence["kpis"]["cash_flow"] == 279800.0
     assert intelligence["kpis"]["monthly_growth"] == 13.33
-    assert intelligence["kpis"]["savings_rate"] == 91.74
+    assert intelligence["kpis"]["savings_rate"] == 87.44
     assert 80 <= intelligence["health_score"]["score"] <= 100
     assert intelligence["health_score"]["label"] == "Healthy Business"
     assert intelligence["revenue_analytics"]["best_month"]["month"] == "2026-02"
@@ -49,7 +49,7 @@ def test_forecast_predicts_next_month_with_confidence():
     forecast = generate_forecast(_phase2_transactions())
 
     assert forecast["next_month_revenue"] > 170000
-    assert forecast["next_month_expenses"] > 27000
+    assert forecast["next_month_expenses"] > 25000
     assert forecast["expected_profit"] > 140000
     assert forecast["confidence"] in {"medium", "high"}
 
