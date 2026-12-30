@@ -7,7 +7,7 @@ ArthaOS is a financial operating system MVP for Indian freelancers, creators, co
 - Frontend: Next.js 15, TypeScript, TailwindCSS, ShadCN-style primitives, Recharts
 - Backend: FastAPI, SQLAlchemy, JWT auth, local file storage
 - Database: PostgreSQL in Docker, SQLite-compatible local defaults
-- AI: OpenAI-compatible chat completions endpoint with deterministic fallbacks
+- Chat: Local deterministic financial Q&A (no external API)
 
 ## Quick Start
 
@@ -21,6 +21,19 @@ Open:
 - Frontend: http://localhost:3000
 - Backend health: http://localhost:8000/health
 - API docs: http://localhost:8000/docs
+
+### Test without Docker (backend only)
+
+```bash
+cd backend
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pytest tests/test_financial_engine.py tests/test_phase2_intelligence.py -v
+# 9 tests should pass
+```
+
+## Local Development
 
 ## Local Development
 

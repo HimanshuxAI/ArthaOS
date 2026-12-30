@@ -9,8 +9,6 @@ SUBSCRIPTION_MERCHANTS = (
     "FIGMA",
     "GOOGLE CLOUD",
     "AWS",
-    "CHATGPT",
-    "OPENAI",
     "LINKEDIN PREMIUM",
     "CANVA",
     "ADOBE",
